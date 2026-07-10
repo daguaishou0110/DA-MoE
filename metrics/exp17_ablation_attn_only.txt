@@ -1,0 +1,32 @@
+Method: Ablation - Descriptor Attention Only
+Extra info: test_loss=0.564915, test_acc=0.756667
+
+Confusion-related counts:
+TP: 908
+TN: 8108
+FP: 292
+FN: 292
+
+Metrics:
+ACC (Accuracy): 0.756667
+REC (Recall / Sensitivity / TPR, macro): 0.748930
+PREC (Precision / PPV, macro): 0.765795
+SPEC (Specificity / TNR, micro-style): 0.965238
+F1 (macro): 0.745579
+MCC (Matthews correlation coefficient): 0.724769
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.68      0.40      0.50       135
+dyed-resection-margins       0.61      0.82      0.70       147
+           esophagitis       0.83      0.58      0.69       154
+          normal-cecum       0.87      0.87      0.87       155
+        normal-pylorus       0.97      0.92      0.94       154
+         normal-z-line       0.67      0.91      0.77       166
+                polyps       0.70      0.68      0.69       136
+    ulcerative-colitis       0.80      0.80      0.80       153
+
+              accuracy                           0.76      1200
+             macro avg       0.77      0.75      0.75      1200
+          weighted avg       0.77      0.76      0.75      1200

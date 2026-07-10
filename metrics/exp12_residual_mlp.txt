@@ -1,0 +1,32 @@
+Method: Residual MLP Classifier (Res-MLP)
+Extra info: test_loss=0.672629, test_acc=0.745833
+
+Confusion-related counts:
+TP: 895
+TN: 8095
+FP: 305
+FN: 305
+
+Metrics:
+ACC (Accuracy): 0.745833
+REC (Recall / Sensitivity / TPR, macro): 0.741636
+PREC (Precision / PPV, macro): 0.756178
+SPEC (Specificity / TNR, micro-style): 0.963690
+F1 (macro): 0.740421
+MCC (Matthews correlation coefficient): 0.711676
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.66      0.45      0.54       135
+dyed-resection-margins       0.62      0.82      0.71       147
+           esophagitis       0.73      0.72      0.72       154
+          normal-cecum       0.92      0.77      0.84       155
+        normal-pylorus       0.96      0.92      0.94       154
+         normal-z-line       0.73      0.81      0.77       166
+                polyps       0.59      0.79      0.68       136
+    ulcerative-colitis       0.84      0.65      0.73       153
+
+              accuracy                           0.75      1200
+             macro avg       0.76      0.74      0.74      1200
+          weighted avg       0.76      0.75      0.75      1200

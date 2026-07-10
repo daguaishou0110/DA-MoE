@@ -1,0 +1,26 @@
+Method: Multi-task MLP - Binary lesion head
+Extra info: test_loss=1.002005
+
+Confusion-related counts:
+TP: 1055
+TN: 1055
+FP: 145
+FN: 145
+
+Metrics:
+ACC (Accuracy): 0.879167
+REC (Recall / Sensitivity / TPR, macro): 0.881851
+PREC (Precision / PPV, macro): 0.871889
+SPEC (Specificity / TNR, micro-style): 0.879167
+F1 (macro): 0.875534
+MCC (Matthews correlation coefficient): 0.753674
+
+Classification report per class:
+              precision    recall  f1-score   support
+
+      normal       0.82      0.89      0.85       475
+      lesion       0.93      0.87      0.90       725
+
+    accuracy                           0.88      1200
+   macro avg       0.87      0.88      0.88      1200
+weighted avg       0.88      0.88      0.88      1200

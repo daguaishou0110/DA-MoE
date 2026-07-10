@@ -1,0 +1,32 @@
+Method: MoE Param Analysis (experts=6, d_model=64)
+Extra info: test_loss=0.531813, test_acc=0.782500
+
+Confusion-related counts:
+TP: 939
+TN: 8139
+FP: 261
+FN: 261
+
+Metrics:
+ACC (Accuracy): 0.782500
+REC (Recall / Sensitivity / TPR, macro): 0.776405
+PREC (Precision / PPV, macro): 0.798832
+SPEC (Specificity / TNR, micro-style): 0.968929
+F1 (macro): 0.773666
+MCC (Matthews correlation coefficient): 0.754875
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.66      0.61      0.64       135
+dyed-resection-margins       0.69      0.73      0.71       147
+           esophagitis       0.94      0.48      0.64       154
+          normal-cecum       0.90      0.86      0.88       155
+        normal-pylorus       0.97      0.97      0.97       154
+         normal-z-line       0.66      0.98      0.79       166
+                polyps       0.78      0.69      0.73       136
+    ulcerative-colitis       0.80      0.89      0.84       153
+
+              accuracy                           0.78      1200
+             macro avg       0.80      0.78      0.77      1200
+          weighted avg       0.80      0.78      0.78      1200

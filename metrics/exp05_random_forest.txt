@@ -1,0 +1,32 @@
+Method: Random Forest (n_estimators=200)
+Extra info: test_acc=0.783333
+
+Confusion-related counts:
+TP: 940
+TN: 8140
+FP: 260
+FN: 260
+
+Metrics:
+ACC (Accuracy): 0.783333
+REC (Recall / Sensitivity / TPR, macro): 0.781151
+PREC (Precision / PPV, macro): 0.782916
+SPEC (Specificity / TNR, micro-style): 0.969048
+F1 (macro): 0.779524
+MCC (Matthews correlation coefficient): 0.752885
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.67      0.79      0.73       135
+dyed-resection-margins       0.78      0.65      0.71       147
+           esophagitis       0.75      0.69      0.72       154
+          normal-cecum       0.82      0.90      0.86       155
+        normal-pylorus       0.91      0.97      0.94       154
+         normal-z-line       0.74      0.80      0.77       166
+                polyps       0.76      0.69      0.73       136
+    ulcerative-colitis       0.83      0.75      0.79       153
+
+              accuracy                           0.78      1200
+             macro avg       0.78      0.78      0.78      1200
+          weighted avg       0.78      0.78      0.78      1200

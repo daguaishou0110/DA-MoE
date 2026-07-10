@@ -1,0 +1,32 @@
+Method: Ablation - Baseline MLP (full features)
+Extra info: test_loss=0.614056, test_acc=0.708333
+
+Confusion-related counts:
+TP: 850
+TN: 8050
+FP: 350
+FN: 350
+
+Metrics:
+ACC (Accuracy): 0.708333
+REC (Recall / Sensitivity / TPR, macro): 0.704691
+PREC (Precision / PPV, macro): 0.653549
+SPEC (Specificity / TNR, micro-style): 0.958333
+F1 (macro): 0.659666
+MCC (Matthews correlation coefficient): 0.680547
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.47      0.98      0.64       135
+dyed-resection-margins       0.00      0.00      0.00       147
+           esophagitis       0.88      0.53      0.66       154
+          normal-cecum       0.86      0.88      0.87       155
+        normal-pylorus       0.95      0.96      0.95       154
+         normal-z-line       0.66      0.93      0.77       166
+                polyps       0.66      0.60      0.63       136
+    ulcerative-colitis       0.76      0.76      0.76       153
+
+              accuracy                           0.71      1200
+             macro avg       0.65      0.70      0.66      1200
+          weighted avg       0.66      0.71      0.67      1200

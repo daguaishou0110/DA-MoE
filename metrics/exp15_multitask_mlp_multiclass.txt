@@ -1,0 +1,32 @@
+Method: Multi-task MLP - Multi-class head
+Extra info: test_loss=1.002005, test_acc_multi=0.625833
+
+Confusion-related counts:
+TP: 751
+TN: 7951
+FP: 449
+FN: 449
+
+Metrics:
+ACC (Accuracy): 0.625833
+REC (Recall / Sensitivity / TPR, macro): 0.623815
+PREC (Precision / PPV, macro): 0.706614
+SPEC (Specificity / TNR, micro-style): 0.946548
+F1 (macro): 0.573928
+MCC (Matthews correlation coefficient): 0.586875
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.50      0.83      0.62       135
+dyed-resection-margins       0.66      0.29      0.40       147
+           esophagitis       0.82      0.45      0.59       154
+          normal-cecum       0.72      0.95      0.82       155
+        normal-pylorus       0.95      0.88      0.91       154
+         normal-z-line       0.61      0.92      0.73       166
+                polyps       0.40      0.65      0.49       136
+    ulcerative-colitis       1.00      0.01      0.03       153
+
+              accuracy                           0.63      1200
+             macro avg       0.71      0.62      0.57      1200
+          weighted avg       0.71      0.63      0.58      1200

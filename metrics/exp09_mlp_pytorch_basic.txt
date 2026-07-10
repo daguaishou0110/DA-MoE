@@ -1,0 +1,32 @@
+Method: PyTorch MLP (2-layer FC)
+Extra info: test_loss=0.635422, test_acc=0.721667
+
+Confusion-related counts:
+TP: 866
+TN: 8066
+FP: 334
+FN: 334
+
+Metrics:
+ACC (Accuracy): 0.721667
+REC (Recall / Sensitivity / TPR, macro): 0.715036
+PREC (Precision / PPV, macro): 0.726513
+SPEC (Specificity / TNR, micro-style): 0.960238
+F1 (macro): 0.702950
+MCC (Matthews correlation coefficient): 0.685902
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.62      0.22      0.33       135
+dyed-resection-margins       0.56      0.88      0.68       147
+           esophagitis       0.70      0.68      0.69       154
+          normal-cecum       0.89      0.82      0.85       155
+        normal-pylorus       0.93      0.97      0.95       154
+         normal-z-line       0.68      0.72      0.70       166
+                polyps       0.63      0.74      0.68       136
+    ulcerative-colitis       0.80      0.69      0.74       153
+
+              accuracy                           0.72      1200
+             macro avg       0.73      0.72      0.70      1200
+          weighted avg       0.73      0.72      0.71      1200

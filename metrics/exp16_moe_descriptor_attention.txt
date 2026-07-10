@@ -1,0 +1,32 @@
+Method: Descriptor-Attention MoE Network
+Extra info: test_loss=0.668256, test_acc=0.704167
+
+Confusion-related counts:
+TP: 845
+TN: 8045
+FP: 355
+FN: 355
+
+Metrics:
+ACC (Accuracy): 0.704167
+REC (Recall / Sensitivity / TPR, macro): 0.700256
+PREC (Precision / PPV, macro): 0.706615
+SPEC (Specificity / TNR, micro-style): 0.957738
+F1 (macro): 0.700821
+MCC (Matthews correlation coefficient): 0.662330
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.52      0.55      0.53       135
+dyed-resection-margins       0.59      0.56      0.58       147
+           esophagitis       0.64      0.69      0.67       154
+          normal-cecum       0.76      0.94      0.84       155
+        normal-pylorus       0.96      0.85      0.90       154
+         normal-z-line       0.67      0.68      0.67       166
+                polyps       0.71      0.65      0.68       136
+    ulcerative-colitis       0.80      0.67      0.73       153
+
+              accuracy                           0.70      1200
+             macro avg       0.71      0.70      0.70      1200
+          weighted avg       0.71      0.70      0.70      1200

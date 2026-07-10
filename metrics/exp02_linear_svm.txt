@@ -1,0 +1,32 @@
+Method: Linear SVM (LinearSVC)
+Extra info: test_acc=0.729167
+
+Confusion-related counts:
+TP: 875
+TN: 8075
+FP: 325
+FN: 325
+
+Metrics:
+ACC (Accuracy): 0.729167
+REC (Recall / Sensitivity / TPR, macro): 0.727665
+PREC (Precision / PPV, macro): 0.727321
+SPEC (Specificity / TNR, micro-style): 0.961310
+F1 (macro): 0.726449
+MCC (Matthews correlation coefficient): 0.690692
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.63      0.70      0.67       135
+dyed-resection-margins       0.71      0.67      0.69       147
+           esophagitis       0.66      0.74      0.70       154
+          normal-cecum       0.83      0.80      0.81       155
+        normal-pylorus       0.90      0.94      0.92       154
+         normal-z-line       0.71      0.63      0.67       166
+                polyps       0.64      0.62      0.63       136
+    ulcerative-colitis       0.73      0.72      0.73       153
+
+              accuracy                           0.73      1200
+             macro avg       0.73      0.73      0.73      1200
+          weighted avg       0.73      0.73      0.73      1200

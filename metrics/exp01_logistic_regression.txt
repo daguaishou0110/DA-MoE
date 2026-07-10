@@ -1,0 +1,32 @@
+Method: Logistic Regression (OvR)
+Extra info: test_acc=0.776667
+
+Confusion-related counts:
+TP: 932
+TN: 8132
+FP: 268
+FN: 268
+
+Metrics:
+ACC (Accuracy): 0.776667
+REC (Recall / Sensitivity / TPR, macro): 0.773149
+PREC (Precision / PPV, macro): 0.773099
+SPEC (Specificity / TNR, micro-style): 0.968095
+F1 (macro): 0.772400
+MCC (Matthews correlation coefficient): 0.744754
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.66      0.71      0.69       135
+dyed-resection-margins       0.74      0.67      0.70       147
+           esophagitis       0.74      0.75      0.75       154
+          normal-cecum       0.83      0.88      0.86       155
+        normal-pylorus       0.94      0.96      0.95       154
+         normal-z-line       0.77      0.77      0.77       166
+                polyps       0.73      0.65      0.68       136
+    ulcerative-colitis       0.78      0.78      0.78       153
+
+              accuracy                           0.78      1200
+             macro avg       0.77      0.77      0.77      1200
+          weighted avg       0.78      0.78      0.78      1200

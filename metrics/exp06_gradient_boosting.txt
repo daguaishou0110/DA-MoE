@@ -1,0 +1,32 @@
+Method: Gradient Boosting Classifier
+Extra info: test_acc=0.787500
+
+Confusion-related counts:
+TP: 945
+TN: 8145
+FP: 255
+FN: 255
+
+Metrics:
+ACC (Accuracy): 0.787500
+REC (Recall / Sensitivity / TPR, macro): 0.785694
+PREC (Precision / PPV, macro): 0.787913
+SPEC (Specificity / TNR, micro-style): 0.969643
+F1 (macro): 0.786356
+MCC (Matthews correlation coefficient): 0.757124
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.68      0.75      0.71       135
+dyed-resection-margins       0.76      0.71      0.73       147
+           esophagitis       0.72      0.73      0.72       154
+          normal-cecum       0.89      0.88      0.89       155
+        normal-pylorus       0.97      0.92      0.94       154
+         normal-z-line       0.73      0.76      0.74       166
+                polyps       0.74      0.72      0.73       136
+    ulcerative-colitis       0.81      0.82      0.82       153
+
+              accuracy                           0.79      1200
+             macro avg       0.79      0.79      0.79      1200
+          weighted avg       0.79      0.79      0.79      1200

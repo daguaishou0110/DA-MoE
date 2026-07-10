@@ -1,0 +1,24 @@
+# IDE / Python
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Raw Kvasir images (too large for GitHub; download separately)
+dataset/kvasir-dataset-v2/
+dataset/kvasir-dataset-v2.zip
+
+# Extracted features are reproducible from the included features zip
+dataset/kvasir-dataset-v2-features/
+
+# Local-only paper drafts (optional)
+*.tex
+references.bib
+abstract.tex
+introduction.tex
+new_paper16.tex

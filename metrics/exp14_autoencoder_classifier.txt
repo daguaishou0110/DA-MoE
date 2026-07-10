@@ -1,0 +1,32 @@
+Method: Autoencoder + Latent MLP Classifier
+Extra info: test_loss=0.816530, test_acc=0.589167
+
+Confusion-related counts:
+TP: 707
+TN: 7907
+FP: 493
+FN: 493
+
+Metrics:
+ACC (Accuracy): 0.589167
+REC (Recall / Sensitivity / TPR, macro): 0.580041
+PREC (Precision / PPV, macro): 0.571973
+SPEC (Specificity / TNR, micro-style): 0.941310
+F1 (macro): 0.532170
+MCC (Matthews correlation coefficient): 0.544237
+
+Classification report per class:
+                        precision    recall  f1-score   support
+
+    dyed-lifted-polyps       0.50      0.67      0.57       135
+dyed-resection-margins       0.59      0.37      0.46       147
+           esophagitis       0.33      0.01      0.01       154
+          normal-cecum       0.69      0.88      0.77       155
+        normal-pylorus       0.90      0.84      0.87       154
+         normal-z-line       0.47      0.99      0.64       166
+                polyps       0.52      0.24      0.33       136
+    ulcerative-colitis       0.58      0.63      0.60       153
+
+              accuracy                           0.59      1200
+             macro avg       0.57      0.58      0.53      1200
+          weighted avg       0.57      0.59      0.54      1200
